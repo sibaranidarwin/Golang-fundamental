@@ -3,10 +3,10 @@ package main
 import "fmt"
 
 func main() {
-	variabel("Darwin", "Sibarani", 23)
+	Variabel("Darwin", "Sibarani", 23)
 }
 
-func variabel(fn string, ln string, age int) {
+func Variabel(fn string, ln string, age int) {
 
 	var firstName string = fn
 	lastName := ln
